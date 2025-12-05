@@ -1,0 +1,7 @@
+.venv/
+gmails/
+compressed/
+attachments/
+__pycache__/
+*.pyc
+.idea/
